@@ -1,0 +1,27 @@
+# Environment
+.env
+
+# Virtual environments
+venv/
+ENV/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs
+.vscode/
+.idea/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Tests
+.pytest_cache/
+
+# OS files
+.DS_Store
